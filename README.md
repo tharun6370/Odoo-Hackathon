@@ -3,9 +3,7 @@
 LeadPilot is a lightweight lead, quotation and follow-up tracker concept for small businesses. This repository starts with a functional browser prototype using sample/local data.
 
 ## Live demo
-[![Deploy to Netlify](https://www.netlify.com/img/deploy/button.svg)](https://app.netlify.com/start/deploy?repository=https://github.com/tharun6370/Odoo-Hackathon)
-
-Connect the repository to Netlify and set the publish directory to `demo` (no build command). Netlify generates the live URL after deployment.
+[![View the GitHub Pages demo](https://img.shields.io/badge/Live_Demo-GitHub_Pages-2563eb?style=for-the-badge)](https://tharun6370.github.io/Odoo-Hackathon/)
 
 ## Features
 - Add and edit leads.
